@@ -19,7 +19,7 @@ Facilitar a vida de quem assiste doramas:
 
 ## Funcionalidades
 
-### 🎬 Organização & Acompanhamento
+### Organização & Acompanhamento
 
 - Marcar doramas como: *Quero Ver*, *Assistindo*, *Pausado*, *Concluído*, *Abandonado*, *Reassistindo*  
 - Acompanhar o progresso por **temporada e episódio**  
