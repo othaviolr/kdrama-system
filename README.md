@@ -25,7 +25,7 @@ Facilitar a vida de quem assiste doramas:
 - Acompanhar o progresso por **temporada e episódio**  
 - Avaliar com **nota, comentário e recomendação (usuário ou nome livre)**  
 
-### 📚 Listas e Prateleiras
+### Listas e Prateleiras
 
 - Criar listas personalizadas (nome, descrição, imagem de capa)  ex: Meus Doramas de Romance fav <3
 - Controle de privacidade: público, privado ou com link para compartilhar
