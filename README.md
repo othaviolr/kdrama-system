@@ -35,7 +35,7 @@ Facilitar a vida de quem assiste doramas:
 - Gostou das músicas tocadas do dorama ou OSTs e abertura?
 - Todo dorama vai ter anexado playlist completa ou OSTs de todas as plataformas!
 
-### 🔍 Exploração
+### Exploração
 
 - Filtros por título, ator, gênero, país ou ano  
 - Páginas completas de doramas, atores e gêneros  
