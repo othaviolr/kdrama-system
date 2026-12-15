@@ -41,7 +41,7 @@ Facilitar a vida de quem assiste doramas:
 - Páginas completas de doramas, atores e gêneros  
 - Visualização de temporadas, avaliações e comentários  
 
-### 🧠 Interação Social
+### Interação Social
 
 - Seguir e ser seguido  
 - Feed de atividades (avaliações, comentários, listas, etc.)  
