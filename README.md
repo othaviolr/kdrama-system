@@ -60,7 +60,7 @@ Facilitar a vida de quem assiste doramas:
     - Ex: “Assista 5 doramas históricos em 1 mês”
     - Com progresso e compartilhamento de conquistas 
 
-### 🗞️ Notícias, Bastidores e Fofocas
+### Notícias, Bastidores e Fofocas
 
 - Página de **notícias sobre doramas, atores, bastidores**
 - Área para **discussões e comentários**
